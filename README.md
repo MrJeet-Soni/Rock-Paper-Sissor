@@ -6,7 +6,7 @@ A modern, interactive, and fully responsive **Rock Paper Scissors Game** built u
 
 ## Preview
 
-<img scr="stocks/Game Preview.png">
+<img src="stocks/Game Preview.png">
 
 
 ## Features
