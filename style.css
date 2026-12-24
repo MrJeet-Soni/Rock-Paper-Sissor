@@ -1,0 +1,188 @@
+*{
+    margin: 0px;
+    padding:0px;
+    box-sizing: border-box;
+    
+}
+
+
+#heading{
+    text-align: center;
+    font-size: 25px;
+    display: flex;
+
+    padding: 2px;
+    font-family: arial;
+    background-color: black;
+    color:white;
+    height: 3rem;
+    width: auto;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4rem;
+   
+}
+
+img:hover{
+   
+    cursor: pointer;
+    border-radius: 100%;
+    display:flex;
+   
+   background-color: rgba(6, 143, 211, 0.288);
+
+
+}
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 100%;
+    padding: 10px;
+   
+    
+
+}
+
+#sub-heading{
+    text-align: center;
+    font-family: arial;
+    font-size: 15px;
+    color: blue;
+}
+
+.vs{
+   
+    justify-content: center;
+    align-items: center;
+    margin-top: 4rem;
+    display: flex;
+    align-items: center;
+    padding:2px;
+    
+}
+
+#you{
+    height: 80px;
+    width: 80px;
+
+}
+
+#vs{
+  height: 100px;
+    width: 100px; 
+   
+}
+
+#computer{
+    height: 80px;
+    width: 80px;
+}
+
+.you{
+    font-family: arial;
+    font-size: 15px;
+    margin-left: 42%;
+    color: blue ;
+    margin-top:-10px;
+    
+}
+.comp{
+    font-family: arial;
+    font-size: 15px;
+    margin-left: 54%;
+    color: blue ;
+    margin-top:-18px;
+}
+
+.score-board{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+    
+    
+}
+
+
+
+#user-score{
+   
+    font-size: 20px;
+    font-family: arial;
+    padding: 1px;
+    color: black;
+    
+}
+
+#comp-score{
+
+    margin-left: 12rem;
+    margin-top: 10px;
+    font-size: 20px;
+    font-family: arial;
+}
+
+.msg-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#msg{
+    margin-top:25px;
+    font-size: 15px;
+    font-family: arial;
+    font-weight: bold;
+    margin-left: 15px;
+    background-color: blue;
+    height: 30px;
+    width: auto;
+    border-radius: 5px;
+    color: white;
+    
+    padding: 5px;
+
+}
+
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+
+    .game-container {
+        width: 100%;
+        padding: 10px;
+    }
+
+}
+
+/* Mobile phones */
+@media screen and (max-width: 480px) {
+
+    .game-container {
+        width: 100%;
+        min-height: 100dvh;
+        padding: 10px;
+    }
+}
+
+/* Standard iPhones */
+@media screen and (max-width: 430px) {
+
+    .game-container {
+        width: 100%;
+        min-height: 100dvh;
+        padding: 10px;
+    } 
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
