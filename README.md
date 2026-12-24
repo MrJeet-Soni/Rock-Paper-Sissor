@@ -63,8 +63,10 @@ Follow these steps to run the game on your computer:
 
 No additional dependencies or installations are required.
 
+
 ## Project Structure
 
+```
 Rock-Paper-Scissors/
 │
 ├── index.html
@@ -72,16 +74,17 @@ Rock-Paper-Scissors/
 ├── app.js
 │
 ├── stocks/
-│    ├── computer.png
-│    └── Game Preview.png
-│    └── paper.png
-│    └── rock.png
-│    └── sissor.png
-│    └── vs.png
-│    └── you.png
+│   ├── computer.png
+│   ├── Game Preview.png
+│   ├── paper.png
+│   ├── rock.png
+│   ├── sissor.png
+│   ├── vs.png
+│   └── you.png
 │
 └── README.md
 ```
+
 
 ## Responsive Design
 
